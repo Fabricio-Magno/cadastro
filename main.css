@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+html{
+    overflow-x: hidden; /* Usado pra todo conteudo que passar a horizontal, esse conteudo nao sera visivel */
+}
+
+.container {
+    max-width: 1024px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+header {
+    position: sticky; /* aqui a gente fala que o header, ele tem uma posição fixa, ou seja, ele fica fixo no topo da pagina, mesmo quando o usuario rolar a pagina pra baixo */
+    top: 0;
+    z-index: 1000; /* aqui a gente fala que o header, ele tem   uma camada de 1000, ou seja, ele fica acima de todos os outros elementos da pagina, mesmo quando o usuario rolar a pagina pra baixo */
+}
+
+header, footer {
+    background-color: #192a56;
+    padding-top: 16px;
+    color: #fff;
+}
+
+header > .container, /*vai jogar os icones das redes sociais pro canto da pagina */
+footer > .container {
+    justify-content: space-between; /* lembra que vc nao consegue colocar os elementos um do lado do outro ?, entao, é com esse comando aqui ze*/
+    align-items: center;
+    padding-bottom: 16px; 
+}
+
+nav {
+    background-color: #575fcf;
+    padding: 16px 0;
+    display: none; /* o menu nao aparece, ele so aparece quando clicar no menu hamburguer, ai a gente vai usar o display block pra mostrar o menu */
+}
+
+nav li {
+    list-style: none;
+    display: inline;
+    margin-right: 16px;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase; /* vai subir a barra do menu quando nao for usado */
+}
+
+nav li a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.menu-hamburguer{ 
+  width: 32px; 
+  cursor: pointer;
+}
+
+.menu-hamburguer span{  /* o que realmente vai aparecer na tela pro usuario */
+  height: 2px; 
+  width: 100%;
+  background-color: #fff; 
+  display: block;
+  margin-bottom: 6px; 
+}
+
+.container-flex{ /* teve que criar uma classe extra pra deixar o conteudo do "sobre a EBAC Motors"um do lado do outro */
+    display: flex;
+}
+
+#sobre-a-loja img{
+    max-width: 400%;
+    margin-right: 24px; /* aqui a gente fala que a imagem do sobre a loja, ela tem um maximo de 400% do tamanho original dela, e aqui a gente fala que a imagem tem uma margem direita de 24px, ou seja, ela tem um espacamento entre o texto e a imagem */
+}
+
+section {
+    padding: 48px 0; /* pra tirar o section que estava colado no carrosel */
+}
+
+section h2 {
+    margin-bottom: 16px;
+
+}
+
+.lista-veiculos{
+    flex-wrap: wrap; /* aqui a gente fala que os itens da lista de veiculos, eles podem quebrar a linha, ou seja, quando chegar no limite do container, ele vai quebrar a linha e continuar na linha de baixo */
+}
+
+.lista-veiculos li {
+    list-style: none;
+    max-width: 30%; /*limita o tamanho da lista em 30%*/
+    margin-bottom: 24px; /* aqui a gente fala que a lista de veiculos, ela tem uma margem inferior de 24px, ou seja, ela tem um espacamento entre os itens da lista */
+}
+
+.lista-veiculos li img {
+    width: 100%; /*a imagem vai ocupar 100% do tamanho da lista, ou seja, ela vai se adaptar ao tamanho da lista*/
+}
+
+.lista-veiculos li h3 {
+    margin: 16px 0;
+
+}
+
+.item-central{ /* nao vai poder ser o justify content - spacbeetween, porque quando colocamos 6 itens, ele ignora o meio, deixando as imagens separadas,
+nesse caso vamos fazer uma nova classe e aplicando ela nos itens centrais */
+    margin: 0 5%
+}
+
+button {
+  display: block; /* aqui a gente fala que o botão tem uma borda arredondada de 4px, ou seja, ele tem um arredondamento nas bordas */
+  width :100%; /* aqui a gente fala que o botão tem uma largura de 100%, ou seja, ele vai ocupar toda a largura da lista */
+  padding: 8px 0; /* aqui a gente fala que o botão tem um padding de8 px pra cima e para baixo, e 0 nas laterais. */
+  border: none;
+  background-color: #025506;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  font-style: italic;
+  cursor: pointer;
+  border-radius: 6px; /* aqui a gente fala que o botão tem uma borda arredondada de 6px, ou seja, ele tem um arredondamento nas bordas */
+
+
+}
+
+.lista-veiculos li button:hover,
+form button:hover {
+    background-color: #079c0c; /* aqui a gente fala que quando o usuario passar o mouse por cima do botão, ele vai mudar a cor de fundo para #079c0c */
+}
+
+.price{
+    margin: 16px 0;
+    display: block;
+}
+.price del{
+    color: #ccc; 
+    font-size: 14px;
+}
+
+.form-campo{
+    margin-bottom: 16px; /* informa que os campos do formulario vao ter um espacamento de 16 px um entre o outro*/
+}
+
+.form-campo label{
+    font-weight:  bold; /* Aqui nos informamos que o campo sera em negrito */
+    display: block; /* aquideixamos o nome em uma linha e o campo em outra */   
+}
+
+.form-campo input,
+.form-campo textarea,
+form button{
+    width:30%; /* 100 por cento do tamanho do container*/
+    display:block;
+    padding:8px;
+}
+
+.form-campo textarea{
+    resize:none; /* aqui a gente fala que o campo de texto, ele nao pode ser redimensionado, ou seja, o usuario nao pode arrastar o campo de texto pra aumentar ou diminuir o tamanho dele */
+    height: 120px;
+}
+.form{
+   max-width: 360px; /* tamanho do form*/
+}
+
+.form button{
+    max-width: 30px; ;
+}
+
+footer li{
+    list-style: none;
+    margin-left: 16px;
+}
+
+footer li img{
+   height: 32px;
+}
